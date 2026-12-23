@@ -1,0 +1,16 @@
+,value
+KO volatility,0.16372961568332398
+PEP volatility,0.19981143020439968
+Correlation,0.5976528969586045
+Drift,0.13487160421077488
+Speed of reversion a,0.37656726507414434
+Half-life (years),1.8406995106796333
+Long-run mean ratio,0.5000537659220963
+Std of log ratio,0.2679452215848155
+Ratio at entry,0.7087938166973526
+Std above mean at entry,1.301941677045466
+KO entry price,89.79000091552734
+PEP entry price,126.68000030517578
+Volatility of return difference,0.16621524436955437
+Volatility if independent,0.2583253659479391
+Share of gap closed in 60 days,0.08581829811601016

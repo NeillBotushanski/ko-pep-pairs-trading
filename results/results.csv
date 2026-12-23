@@ -1,0 +1,7 @@
+,,Expected value,Expected P&L,5th percentile P&L,95th percentile P&L
+"Enter 9 Oct, value on 16 Oct",Model A,100099.0,99.0,-3745.0,3977.0
+"Enter 9 Oct, value on 16 Oct",Model B,100349.0,349.0,-3485.0,4217.0
+"Enter 12 Oct, value on 16 Oct",Model A,100080.0,80.0,-3360.0,3537.0
+"Enter 12 Oct, value on 16 Oct",Model B,100288.0,288.0,-3145.0,3739.0
+"Enter 12 Oct, value on day 60",Model A,101191.0,1191.0,-12354.0,15260.0
+"Enter 12 Oct, value on day 60",Model B,104281.0,4281.0,-8753.0,17883.0
